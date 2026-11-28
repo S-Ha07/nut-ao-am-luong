@@ -1,0 +1,6 @@
+{
+  "name": "TouchVol",
+  "description": "Nút ẩn tăng giảm âm lượng chạy ổn định, điều khiển âm thanh bằng cử chỉ nhanh và khởi động lại thiết bị nhanh chóng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

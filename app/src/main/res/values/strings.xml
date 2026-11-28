@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TouchVol</string>
+    <string name="accessibility_service_label">TouchVol – Nút Nguồn &amp; Khởi động lại</string>
+    <string name="accessibility_service_description">Cho phép TouchVol mở bảng nguồn hệ thống (Khởi động lại / Tắt nguồn) và khóa màn hình bằng một chạm mà không cần bấm phím cứng. Ứng dụng không đọc hoặc thu thập nội dung màn hình của bạn.</string>
+    <string name="shortcut_reboot_short">Khởi động lại</string>
+    <string name="shortcut_reboot_long">Mở bảng khởi động lại máy</string>
+    <string name="notification_channel_name">Nút âm lượng ẩn TouchVol</string>
+    <string name="notification_channel_desc">Giữ nút ẩn tăng giảm âm lượng và cử chỉ nhanh chạy ổn định liên tục.</string>
+    <string name="notification_title">Nút âm lượng ẩn đang hoạt động</string>
+    <string name="notification_text">Chạm vào cạnh màn hình để chỉnh âm lượng hoặc vuốt nhanh.</string>
+    <string name="action_power_menu">Bảng nguồn</string>
+    <string name="action_stop_overlay">Tạm tắt</string>
+</resources>
